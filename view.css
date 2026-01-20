@@ -1,0 +1,54 @@
+body {
+    background: black;
+    font-family: Arial, sans-serif;
+}
+
+/* Title */
+h2 {
+    color: #ff1744;
+    text-shadow: 0 0 10px red;
+    letter-spacing: 2px;
+}
+
+/* Table design */
+table {
+    border-collapse: collapse;
+    margin-top: 20px;
+    width: 60%;
+    box-shadow: 0 0 20px red;
+}
+
+/* Table cells */
+th,
+td {
+    padding: 15px;
+    text-align: center;
+    font-size: 18px;
+}
+
+/* Header cells */
+th {
+    color: #00e5ff;
+    border-bottom: 2px solid red;
+}
+
+/* Row style */
+tr {
+    transition: 0.3s;
+}
+
+/* Hover effect */
+tr:hover {
+    background: rgba(255, 0, 0, 0.15);
+    transform: scale(1.03);
+}
+
+/* Number column */
+td.number {
+    color: yellow;
+}
+
+/* Username column */
+td:not(.number) {
+    color: red;
+}
